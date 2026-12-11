@@ -1,11 +1,11 @@
 ﻿# Changelog
 
-## [0.5.1](https://github.com/Gravinium-VR/Jilwer/releases/tag/0.5.1) - 2026-12-11
+## [0.5.2](https://github.com/Gravinium-VR/Jilwer/releases/tag/0.5.2) - 2026-12-11
 
 ### Notes
 
 - Build fail bc of ref tags being messed up. Just brute forcing it with a new
-version.
+version. (One more time for good luck)
 
 ## [0.5.0]() - 2026-12-11
 
