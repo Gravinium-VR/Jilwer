@@ -1,5 +1,22 @@
 ﻿# Changelog
 
+## [0.5.0](https://github.com/Gravinium-VR/Jilwer/releases/tag/0.5.0) - 2026-12-11
+
+### Notes
+
+- Rewrote a single piece of code since I believe it was AI generated during
+early development. Simply replaced with an equivalent piece of code.
+
+### Added
+
+### Changed
+
+### Removed
+
+- ObjectPoolSpawner was removed since it did not work. May go back and try to
+get it working, but I'm not sure.
+- Event attribute removed, not used.
+
 ## [0.4.0](https://github.com/Gravinium-VR/Jilwer/releases/tag/0.4.0) - 2026-11-05
 
 ### Notes

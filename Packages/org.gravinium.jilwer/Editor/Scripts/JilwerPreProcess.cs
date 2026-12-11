@@ -13,7 +13,6 @@ namespace Gravinium.Jilwer.Editor
         private static readonly IPreProcess[] Passes =
         {
             new TypeRegistryPreProcess(),
-            new ObjectPoolSpawnerPreProcess(),
         };
         
         [PostProcessScene(-10000)]

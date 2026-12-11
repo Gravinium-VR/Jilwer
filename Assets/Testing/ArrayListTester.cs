@@ -3,7 +3,6 @@ using UdonSharp;
 using UnityEngine;
 using Gravinium.Jilwer.Core;
 using Gravinium.Jilwer.Collections;
-using Gravinium.Jilwer.VRC;
 
 [UdonBehaviourSyncMode(BehaviourSyncMode.None)]
 public class ArrayListTester : UdonSharpBehaviour

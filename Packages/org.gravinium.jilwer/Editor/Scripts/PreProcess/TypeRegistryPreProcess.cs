@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
 using Gravinium.Jilwer.Core;
@@ -41,13 +42,19 @@ namespace Gravinium.Jilwer.Editor.PreProcess
         
         private static Type[] GetAllRegistries()
         {
-            return AppDomain.CurrentDomain.GetAssemblies()
-                .SelectMany(a => {
-                    try { return a.GetTypes(); }
-                    catch (ReflectionTypeLoadException e) { return e.Types.Where(t => t != null); }
-                }).Where(t => typeof(UdonSharpBehaviour).IsAssignableFrom(t) &&
-                              !t.IsAbstract &&
-                              t.GetCustomAttribute<JilwerType>() != null).ToArray();
+            List<Type> types = new();
+
+            var assemblies = AppDomain.CurrentDomain.GetAssemblies();
+            foreach (var assembly in assemblies)
+            {
+                var assemblyTypes = assembly.GetTypes();
+                types.AddRange(assemblyTypes.Where(
+                    assemblyType => typeof(UdonSharpBehaviour).IsAssignableFrom(assemblyType) &&
+                                    !assemblyType.IsAbstract &&
+                                    assemblyType.GetCustomAttribute<JilwerType>() != null));
+            }
+
+            return types.ToArray();
         }
     }
 }
